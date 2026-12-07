@@ -1,0 +1,25 @@
+{
+  "id": "npp-hmi-timing",
+  "manuscript_id_reject": "ADVEI-D-26-14006",
+  "reject_journal": "Advanced Engineering Informatics",
+  "reject_reason": "Only ~316 simulator runs; no real plant or operator evaluation; display aid is not safety-class.",
+  "title": "How Soon Can a Display Show a Certified Accident Diagnosis? Timing Split-Conformal Sets on Public NPPAD Runs",
+  "host": "Reliability Engineering & System Safety",
+  "host_alternates": [
+    "Reliability Engineering & System Safety",
+    "Nuclear Engineering and Design",
+    "NPIC&HMIT / ISOFIC proceedings (human-factors / operator-aid track)"
+  ],
+  "author": "Mohammad Parsa Sohrabi",
+  "email": "oil.ms.sohrabi@gmail.com",
+  "affiliation": "Petro Pala Toos, Tehran, Iran",
+  "domain": "energy",
+  "repo": "https://github.com/parsasohrab1/articles-npp-hmi-timing",
+  "fully_registered": false,
+  "status": "remediated_ms_ready_user_self_register",
+  "trl_claimed": 4,
+  "trl_note": "TRL 4 for closed-set timing on public NPPAD simulator data. TRL 5 not reached: no plant/full-scope replay with known initiating events and no operator study. Open-set NO_MATCH / Mahalanobis / energy safeguards are not reliable.",
+  "n_runs_evaluated": 316,
+  "n_run_files_available": 336,
+  "pack": "C:\\Users\\asus\\Documents\\articles\\npp-hmi-upload"
+}

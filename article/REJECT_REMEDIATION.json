@@ -1,0 +1,16 @@
+{
+  "reject_journal": "Advanced Engineering Informatics",
+  "reject_id": "ADVEI-D-26-14006",
+  "reason": "Limited to ~316 simulation runs; no plant/operator evaluation; not safety-classified HMI.",
+  "host": "Reliability Engineering & System Safety",
+  "remediation": [
+    "Keep public NPPAD evaluation with timing-to-certified-diagnosis metrics (first correct singleton CDF)",
+    "Report open-set failure modes honestly (empty conformal set, Mahalanobis, energy)",
+    "Document TRL 4 simulator-only maturity and explicit limitations",
+    "Remap off AEI to RESS / Nuclear Engineering and Design / NPIC-friendly host",
+    "Affiliation: Petro Pala Toos, Tehran, Iran"
+  ],
+  "figs": ["fig1_timing.png", "fig2_windows.png", "fig3_openset.png"],
+  "ms": "npp-hmi-REALDATA-manuscript.docx",
+  "fully_registered": false
+}
