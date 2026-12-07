@@ -154,5 +154,5 @@ Correct singleton by 120 s: {_r3(timing["share_resolved_by_120s"])}. None by 600
 
 ## Decision
 
-Do not upload. The abstract deadline is still open on the check date. Submission stays closed because a patent attorney has not confirmed that the text discloses no claimed method. The note in [../article/abstract.md](../article/abstract.md) is not a submission. The internal filing card is [REGISTRATION.md](REGISTRATION.md).
+Do not upload to the NPIC portal from this agent. The 2026 abstract deadline is past relative to the 2026-12-07 remediation. For journal self-registration, remap off AEI (ADVEI-D-26-14006) to Reliability Engineering & System Safety (primary) or Nuclear Engineering and Design / a later NPIC cycle — see [../article/META.json](../article/META.json). Submission of claimed methods stays closed until a patent attorney confirms the text. The note in [../article/abstract.md](../article/abstract.md) is not a submission. The internal filing card is [REGISTRATION.md](REGISTRATION.md).
 """

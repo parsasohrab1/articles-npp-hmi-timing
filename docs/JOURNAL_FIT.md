@@ -26,6 +26,6 @@ The question is when a display may show one accident type, which sits next to HF
 
 Correct singleton by 120 s: 0.958. None by 600 s: 0.035. At 300 s the held-out conformal set is empty on 0.027 of runs. Mahalanobis AUROC 0.615. Energy AUROC 0.513. Full rows are on the filing card.
 
-## Decision (updated 2026-12-07)
+## Decision
 
-NPIC&HMIT abstract deadline (20 Nov 2026) is past for the 2027 meeting check. **Remap for journal self-registration:** primary host **Reliability Engineering & System Safety**; alternates **Nuclear Engineering and Design** and a future NPIC/ISOFIC cycle. AEI reject ADVEI-D-26-14006 (simulator-only / no operator / not safety-class) is addressed by honest limitations + timing-to-certified-diagnosis metrics on public NPPAD, not by claiming plant validation. See [../article/META.json](../article/META.json). The internal filing card is [REGISTRATION.md](REGISTRATION.md).
+Do not upload to the NPIC portal from this agent. The 2026 abstract deadline is past relative to the 2026-12-07 remediation. For journal self-registration, remap off AEI (ADVEI-D-26-14006) to Reliability Engineering & System Safety (primary) or Nuclear Engineering and Design / a later NPIC cycle — see [../article/META.json](../article/META.json). Submission of claimed methods stays closed until a patent attorney confirms the text. The note in [../article/abstract.md](../article/abstract.md) is not a submission. The internal filing card is [REGISTRATION.md](REGISTRATION.md).
