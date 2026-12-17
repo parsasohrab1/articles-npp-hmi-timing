@@ -8,7 +8,7 @@ from __future__ import annotations
 
 REPO = "https://github.com/parsasohrab1/articles-npp-hmi-timing"
 BRANCH = "cursor/npp-hmi-ned-remediation-3e84"
-PULL = "https://github.com/parsasohrab1/articles-npp-hmi-timing/pull/TBD"
+PULL = "https://github.com/parsasohrab1/articles-npp-hmi-timing/pull/4"
 TITLE = "Time to a certified diagnosis on simulated NPPAD accident runs"
 CALL = "NPIC&HMIT and ISOFIC 2027"
 CALL_PAGE = "https://www.ans.org/meetings/npichmitisofic2027/"

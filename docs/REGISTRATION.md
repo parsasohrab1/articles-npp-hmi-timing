@@ -7,7 +7,7 @@
 | محصول | HMI-Timing |
 | ریپو | https://github.com/parsasohrab1/articles-npp-hmi-timing |
 | شاخه | `cursor/npp-hmi-ned-remediation-3e84` |
-| پیش‌نویس بررسی | https://github.com/parsasohrab1/articles-npp-hmi-timing/pull/TBD |
+| پیش‌نویس بررسی | https://github.com/parsasohrab1/articles-npp-hmi-timing/pull/4 |
 | بلوغ | سطح بلوغ ۵ برای اندازه‌گیری تکرارپذیر روی NPPAD عمومی؛ دروازه‌ی مجموعه‌ی باز قابل اتکا نیست |
 | نوع داده | شبیه‌ساز PWR (NPPAD، نه اندازه‌گیری نیروگاه) |
 | داده | NPPAD، مخزن عمومی thu-inet/NuclearPowerPlantAccidentData |
