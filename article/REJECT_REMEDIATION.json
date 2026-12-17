@@ -3,7 +3,7 @@
   "reject_id": "ANUCENE-D-26-02277",
   "reason": "Unsuitable for the journal (desk decision, 17 December 2026).",
   "host": "Nuclear Engineering and Design",
-  "host_portal": "https://www.editorialmanager.com/nued/",
+  "host_portal": "https://www.editorialmanager.com/ned/default.aspx",
   "remediation": [
     "Keep public NPPAD evaluation with timing-to-certified-diagnosis metrics (first correct singleton CDF)",
     "Report open-set failure modes honestly (empty conformal set, Mahalanobis, energy)",
