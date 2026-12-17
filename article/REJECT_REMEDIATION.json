@@ -1,16 +1,18 @@
 {
-  "reject_journal": "Advanced Engineering Informatics",
-  "reject_id": "ADVEI-D-26-14006",
-  "reason": "Limited to ~316 simulation runs; no plant/operator evaluation; not safety-classified HMI.",
-  "host": "Reliability Engineering & System Safety",
+  "reject_journal": "Annals of Nuclear Energy",
+  "reject_id": "ANUCENE-D-26-02277",
+  "reason": "Unsuitable for the journal (desk decision, 17 December 2026).",
+  "host": "Nuclear Engineering and Design",
+  "host_portal": "https://www.editorialmanager.com/ned/default.aspx",
   "remediation": [
     "Keep public NPPAD evaluation with timing-to-certified-diagnosis metrics (first correct singleton CDF)",
     "Report open-set failure modes honestly (empty conformal set, Mahalanobis, energy)",
-    "Document TRL 4 simulator-only maturity and explicit limitations",
-    "Remap off AEI to RESS / Nuclear Engineering and Design / NPIC-friendly host",
-    "Affiliation: Petro Pala Toos, Tehran, Iran"
+    "State maturity level 5 on reproducible public-simulator evidence and explicit limitations (not plant or operator deployment)",
+    "Remap off Annals to Nuclear Engineering and Design (SUB-0); distinct from nuc-pdm PdM and nuclear-openset classification task",
+    "Affiliation: Petro Pala Toos, Tehran, Iran",
+    "Author: Mohammad Parsa Sohrabi (محمد پارسا سهرابی)"
   ],
   "figs": ["fig1_timing.png", "fig2_windows.png", "fig3_openset.png"],
-  "ms": "npp-hmi-REALDATA-manuscript.docx",
+  "ms": "NED-npp-hmi-timing-manuscript.docx",
   "fully_registered": false
 }

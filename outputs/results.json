@@ -1,4 +1,19 @@
 {
+ "maturity_level": 5,
+ "public_data": {
+  "name": "NPPAD simulated PWR accident runs (NuclearPowerPlantAccidentData)",
+  "url": "https://github.com/thu-inet/NuclearPowerPlantAccidentData",
+  "licence": "CC BY 4.0 (Sci. Data 2022; repository terms)",
+  "accessed": "2026-12-17"
+ },
+ "reproduce": "python scripts/run_experiment.py",
+ "baselines": [
+  "training-set majority accident label per window",
+  "random forest point prediction without conformal calibration",
+  "class-conditional Mahalanobis open-set score in PCA subspace",
+  "multinomial logistic energy open-set score in PCA subspace"
+ ],
+ "statistics": "mean and standard deviation over 10 run-level random splits; first-correct-singleton timing CDF over pooled test runs",
  "n_runs": 316,
  "types": [
   "FLB",

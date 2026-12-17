@@ -6,9 +6,9 @@
 |---|---|
 | محصول | HMI-Timing |
 | ریپو | https://github.com/parsasohrab1/articles-npp-hmi-timing |
-| شاخه | `feat/npp-hmi-timing-realdata` |
-| پیش‌نویس بررسی | https://github.com/parsasohrab1/articles-npp-hmi-timing/pull/3 |
-| بلوغ | TRL 4 برای زمان تشخیص روی شبیه‌ساز؛ دروازه‌ی مجموعه‌ی باز تأیید نشده |
+| شاخه | `cursor/npp-hmi-ned-remediation-3e84` |
+| پیش‌نویس بررسی | https://github.com/parsasohrab1/articles-npp-hmi-timing/pull/4 |
+| بلوغ | سطح بلوغ ۵ برای اندازه‌گیری تکرارپذیر روی NPPAD عمومی؛ دروازه‌ی مجموعه‌ی باز قابل اتکا نیست |
 | نوع داده | شبیه‌ساز PWR (NPPAD، نه اندازه‌گیری نیروگاه) |
 | داده | NPPAD، مخزن عمومی thu-inet/NuclearPowerPlantAccidentData |
 | عنوان یادداشت | Time to a certified diagnosis on simulated NPPAD accident runs |
