@@ -7,8 +7,8 @@ unsubmitted: a patent attorney has not reviewed the text.
 from __future__ import annotations
 
 REPO = "https://github.com/parsasohrab1/articles-npp-hmi-timing"
-BRANCH = "feat/npp-hmi-timing-realdata"
-PULL = "https://github.com/parsasohrab1/articles-npp-hmi-timing/pull/3"
+BRANCH = "cursor/npp-hmi-ned-remediation-3e84"
+PULL = "https://github.com/parsasohrab1/articles-npp-hmi-timing/pull/TBD"
 TITLE = "Time to a certified diagnosis on simulated NPPAD accident runs"
 CALL = "NPIC&HMIT and ISOFIC 2027"
 CALL_PAGE = "https://www.ans.org/meetings/npichmitisofic2027/"
@@ -70,7 +70,7 @@ def registration_markdown(results: dict) -> str:
 | ریپو | {REPO} |
 | شاخه | `{BRANCH}` |
 | پیش‌نویس بررسی | {PULL} |
-| بلوغ | TRL 4 برای زمان تشخیص روی شبیه‌ساز؛ دروازه‌ی مجموعه‌ی باز تأیید نشده |
+| بلوغ | سطح بلوغ ۵ برای اندازه‌گیری تکرارپذیر روی NPPAD عمومی؛ دروازه‌ی مجموعه‌ی باز قابل اتکا نیست |
 | نوع داده | شبیه‌ساز PWR (NPPAD، نه اندازه‌گیری نیروگاه) |
 | داده | NPPAD، مخزن عمومی thu-inet/NuclearPowerPlantAccidentData |
 | عنوان یادداشت | {TITLE} |
@@ -154,5 +154,5 @@ Correct singleton by 120 s: {_r3(timing["share_resolved_by_120s"])}. None by 600
 
 ## Decision
 
-Do not upload to the NPIC portal from this agent. The 2026 abstract deadline is past relative to the 2026-12-07 remediation. For journal self-registration, remap off AEI (ADVEI-D-26-14006) to Reliability Engineering & System Safety (primary) or Nuclear Engineering and Design / a later NPIC cycle — see [../article/META.json](../article/META.json). Submission of claimed methods stays closed until a patent attorney confirms the text. The note in [../article/abstract.md](../article/abstract.md) is not a submission. The internal filing card is [REGISTRATION.md](REGISTRATION.md).
+Do not upload to the NPIC portal from this agent. The 2026 abstract deadline is past relative to the 2026-12-07 remediation. For journal self-registration, target Nuclear Engineering and Design after Annals desk reject ANUCENE-D-26-02277 — see [../article/META.json](../article/META.json). Submission of claimed methods stays closed until a patent attorney confirms the text. The note in [../article/abstract.md](../article/abstract.md) is not a submission. The internal filing card is [REGISTRATION.md](REGISTRATION.md).
 """

@@ -4,7 +4,7 @@ How soon after a nuclear-plant accident begins can a data-driven aid show an ope
 
 Method: run-level splits of the public NPPAD simulator data, random forest per time window, split-conformal prediction sets (95 % / 90 %), display states SINGLE / CANDIDATES / NO_MATCH, and first-correct-singleton time. The open-set test holds out one accident type. Besides the empty conformal set, it scores the same runs with a class-conditional Mahalanobis distance and with the energy of a multinomial logistic model (both in a 10-component PCA subspace fit only on the known training runs). Those scores do not change the display.
 
-**Maturity: TRL 4 for closed-set timing on simulator data.** The open-set safeguard is not reliable. See [docs/TRL.md](docs/TRL.md).
+**Maturity level 5** on reproducible public NPPAD simulator runs (timing-to-certified-diagnosis and open-set audits). The open-set safeguard is not reliable. See [docs/MATURITY.md](docs/MATURITY.md).
 
 This repository reports that measurement only. Methods covered by filed patent claims are not described here.
 
