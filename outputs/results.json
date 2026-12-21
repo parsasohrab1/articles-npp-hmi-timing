@@ -7,12 +7,6 @@
   "accessed": "2026-12-17"
  },
  "reproduce": "python scripts/run_experiment.py",
- "baselines": [
-  "training-set majority accident label per window",
-  "random forest point prediction without conformal calibration",
-  "class-conditional Mahalanobis open-set score in PCA subspace",
-  "multinomial logistic energy open-set score in PCA subspace"
- ],
  "statistics": "mean and standard deviation over 10 run-level random splits; first-correct-singleton timing CDF over pooled test runs",
  "n_runs": 316,
  "types": [
@@ -576,6 +570,258 @@
   "mean_unknown_singleton_wrong": 0.6813712522045856,
   "mean_known_empty": 0.0036292474648639034
  },
+ "baselines": {
+  "names": [
+   "training-set majority accident label per window",
+   "random forest point prediction without conformal sets",
+   "class-conditional Mahalanobis open-set score in PCA subspace",
+   "multinomial logistic energy open-set score in PCA subspace"
+  ],
+  "majority_label_accuracy": {
+   "20": [
+    0.0875,
+    0.0
+   ],
+   "40": [
+    0.0875,
+    0.0
+   ],
+   "60": [
+    0.0875,
+    0.0
+   ],
+   "90": [
+    0.0875,
+    0.0
+   ],
+   "120": [
+    0.0875,
+    0.0
+   ],
+   "180": [
+    0.0875,
+    0.0
+   ],
+   "300": [
+    0.0875,
+    0.0
+   ],
+   "600": [
+    0.0875,
+    0.0
+   ]
+  },
+  "rf_point_accuracy_alpha_0.05": {
+   "20": {
+    "accuracy": [
+     0.26250000000000007,
+     5.551115123125783e-17
+    ],
+    "coverage": [
+     0.9625,
+     0.0
+    ],
+    "mean_size": [
+     6.3375,
+     0.0
+    ],
+    "singleton": [
+     0.0875,
+     0.0
+    ],
+    "singleton_correct": [
+     0.0875,
+     0.0
+    ],
+    "empty": [
+     0.0,
+     0.0
+    ]
+   },
+   "40": {
+    "accuracy": [
+     0.26250000000000007,
+     5.551115123125783e-17
+    ],
+    "coverage": [
+     0.9625,
+     0.0
+    ],
+    "mean_size": [
+     6.3375,
+     0.0
+    ],
+    "singleton": [
+     0.0875,
+     0.0
+    ],
+    "singleton_correct": [
+     0.0875,
+     0.0
+    ],
+    "empty": [
+     0.0,
+     0.0
+    ]
+   },
+   "60": {
+    "accuracy": [
+     0.26250000000000007,
+     5.551115123125783e-17
+    ],
+    "coverage": [
+     0.9625,
+     0.0
+    ],
+    "mean_size": [
+     6.3375,
+     0.0
+    ],
+    "singleton": [
+     0.0875,
+     0.0
+    ],
+    "singleton_correct": [
+     0.0875,
+     0.0
+    ],
+    "empty": [
+     0.0,
+     0.0
+    ]
+   },
+   "90": {
+    "accuracy": [
+     0.9662499999999999,
+     0.018582585934148133
+    ],
+    "coverage": [
+     0.9625,
+     0.02165063509461097
+    ],
+    "mean_size": [
+     1.0162499999999999,
+     0.09843303561305017
+    ],
+    "singleton": [
+     0.95,
+     0.031124748994971817
+    ],
+    "singleton_correct": [
+     0.9412499999999999,
+     0.03309550573718432
+    ],
+    "empty": [
+     0.025,
+     0.0223606797749979
+    ]
+   },
+   "120": {
+    "accuracy": [
+     0.95375,
+     0.025647855660854008
+    ],
+    "coverage": [
+     0.9587499999999999,
+     0.01858258593414815
+    ],
+    "mean_size": [
+     1.0325,
+     0.08609587678861283
+    ],
+    "singleton": [
+     0.9437499999999999,
+     0.04266512041469003
+    ],
+    "singleton_correct": [
+     0.925,
+     0.04437059837324711
+    ],
+    "empty": [
+     0.0175,
+     0.021065374432940896
+    ]
+   },
+   "180": {
+    "accuracy": [
+     0.9262500000000001,
+     0.02820128543169619
+    ],
+    "coverage": [
+     0.9625,
+     0.03211308144666282
+    ],
+    "mean_size": [
+     1.21125,
+     0.21790551278019563
+    ],
+    "singleton": [
+     0.825,
+     0.0956882960450232
+    ],
+    "singleton_correct": [
+     0.8012499999999999,
+     0.0775503868462305
+    ],
+    "empty": [
+     0.00875,
+     0.015860721925561903
+    ]
+   },
+   "300": {
+    "accuracy": [
+     0.9349999999999999,
+     0.026692695630078273
+    ],
+    "coverage": [
+     0.9612499999999999,
+     0.03642200571083366
+    ],
+    "mean_size": [
+     1.1887500000000002,
+     0.2497780264554911
+    ],
+    "singleton": [
+     0.83375,
+     0.11250694423012295
+    ],
+    "singleton_correct": [
+     0.8125,
+     0.09937303457175896
+    ],
+    "empty": [
+     0.0125,
+     0.025617376914898994
+    ]
+   },
+   "600": {
+    "accuracy": [
+     0.9037499999999999,
+     0.031647472252930395
+    ],
+    "coverage": [
+     0.95875,
+     0.0383446541254449
+    ],
+    "mean_size": [
+     1.15375,
+     0.1224808658525894
+    ],
+    "singleton": [
+     0.8325000000000001,
+     0.0722841614740048
+    ],
+    "singleton_correct": [
+     0.8099999999999999,
+     0.058309518948453
+    ],
+    "empty": [
+     0.0125,
+     0.023717082451262844
+    ]
+   }
+  }
+ },
  "open_set_scores": {
   "alpha": 0.05,
   "seeds": 5,
@@ -668,13 +914,13 @@
        "held_out": "FLB",
        "unknown_detect": 0.0,
        "known_reject": 0.03287671232876712,
-       "auroc": 0.8897260273972603
+       "auroc": 0.8898238747553815
       },
       {
        "held_out": "LLB",
        "unknown_detect": 0.0,
        "known_reject": 0.03561643835616438,
-       "auroc": 0.0566536203522505
+       "auroc": 0.05655577299412917
       },
       {
        "held_out": "LOCA",
@@ -686,7 +932,7 @@
        "held_out": "LOCAC",
        "unknown_detect": 0.06428571428571428,
        "known_reject": 0.021917808219178082,
-       "auroc": 0.3851272015655577
+       "auroc": 0.38532289628180044
       },
       {
        "held_out": "LR",
@@ -704,7 +950,7 @@
        "held_out": "RI",
        "unknown_detect": 0.029629629629629627,
        "known_reject": 0.03287671232876712,
-       "auroc": 0.5446981227803146
+       "auroc": 0.5454084221207509
       },
       {
        "held_out": "RW",
@@ -716,7 +962,7 @@
        "held_out": "SGATR",
        "unknown_detect": 0.02857142857142857,
        "known_reject": 0.03835616438356164,
-       "auroc": 0.6992172211350293
+       "auroc": 0.6994129158512721
       },
       {
        "held_out": "SGBTR",
@@ -733,13 +979,13 @@
       {
        "held_out": "SLBOC",
        "unknown_detect": 0.0,
-       "known_reject": 0.03561643835616438,
+       "known_reject": 0.03835616438356164,
        "auroc": 0.8986301369863015
       }
      ],
      "mean_unknown_detect": 0.0609347442680776,
-     "mean_known_reject": 0.03252979896815513,
-     "mean_auroc": 0.5601621784270185
+     "mean_known_reject": 0.03275810947043824,
+     "mean_auroc": 0.560253985824762
     }
    },
    "120": {
@@ -828,31 +1074,31 @@
        "held_out": "FLB",
        "unknown_detect": 0.22142857142857145,
        "known_reject": 0.024657534246575342,
-       "auroc": 0.8814090019569472
+       "auroc": 0.8815068493150685
       },
       {
        "held_out": "LLB",
        "unknown_detect": 0.0,
        "known_reject": 0.01917808219178082,
-       "auroc": 0.07808219178082193
+       "auroc": 0.07818003913894325
       },
       {
        "held_out": "LOCA",
        "unknown_detect": 0.0,
        "known_reject": 0.021917808219178082,
-       "auroc": 0.15547945205479455
+       "auroc": 0.1545009784735812
       },
       {
        "held_out": "LOCAC",
        "unknown_detect": 0.07142857142857142,
        "known_reject": 0.0136986301369863,
-       "auroc": 0.3411937377690803
+       "auroc": 0.3409001956947163
       },
       {
        "held_out": "LR",
        "unknown_detect": 0.02857142857142857,
        "known_reject": 0.01917808219178082,
-       "auroc": 0.9047945205479453
+       "auroc": 0.9039138943248533
       },
       {
        "held_out": "MD",
@@ -864,13 +1110,13 @@
        "held_out": "RI",
        "unknown_detect": 0.08888888888888888,
        "known_reject": 0.0136986301369863,
-       "auroc": 0.5709791983764586
+       "auroc": 0.571689497716895
       },
       {
        "held_out": "RW",
        "unknown_detect": 0.04285714285714285,
        "known_reject": 0.021917808219178082,
-       "auroc": 0.10900195694716244
+       "auroc": 0.1076320939334638
       },
       {
        "held_out": "SGATR",
@@ -882,7 +1128,7 @@
        "held_out": "SGBTR",
        "unknown_detect": 0.0,
        "known_reject": 0.0273972602739726,
-       "auroc": 0.3513698630136986
+       "auroc": 0.3503913894324853
       },
       {
        "held_out": "SLBIC",
@@ -899,7 +1145,7 @@
      ],
      "mean_unknown_detect": 0.04576719576719576,
      "mean_known_reject": 0.020897823637549665,
-     "mean_auroc": 0.5597717498973207
+     "mean_auroc": 0.5594721678625788
     }
    },
    "300": {
@@ -988,13 +1234,13 @@
        "held_out": "FLB",
        "unknown_detect": 0.19285714285714284,
        "known_reject": 0.03561643835616438,
-       "auroc": 0.5819960861056751
+       "auroc": 0.5823874755381604
       },
       {
        "held_out": "LLB",
        "unknown_detect": 0.014285714285714285,
        "known_reject": 0.01917808219178082,
-       "auroc": 0.26849315068493157
+       "auroc": 0.26927592954990215
       },
       {
        "held_out": "LOCA",
@@ -1006,13 +1252,13 @@
        "held_out": "LOCAC",
        "unknown_detect": 0.0,
        "known_reject": 0.021917808219178082,
-       "auroc": 0.17622309197651662
+       "auroc": 0.1764187866927593
       },
       {
        "held_out": "LR",
        "unknown_detect": 0.37857142857142856,
        "known_reject": 0.024657534246575342,
-       "auroc": 0.9551859099804305
+       "auroc": 0.9539138943248533
       },
       {
        "held_out": "MD",
@@ -1030,7 +1276,7 @@
        "held_out": "RW",
        "unknown_detect": 0.05,
        "known_reject": 0.021917808219178082,
-       "auroc": 0.17876712328767125
+       "auroc": 0.17866927592954993
       },
       {
        "held_out": "SGATR",
@@ -1042,13 +1288,13 @@
        "held_out": "SGBTR",
        "unknown_detect": 0.007142857142857143,
        "known_reject": 0.01917808219178082,
-       "auroc": 0.31409001956947163
+       "auroc": 0.3147749510763209
       },
       {
        "held_out": "SLBIC",
        "unknown_detect": 0.0,
        "known_reject": 0.023376623376623377,
-       "auroc": 0.4528138528138529
+       "auroc": 0.45483405483405476
       },
       {
        "held_out": "SLBOC",
@@ -1059,7 +1305,7 @@
      ],
      "mean_unknown_detect": 0.06461640211640211,
      "mean_known_reject": 0.022724307655814503,
-     "mean_auroc": 0.5132025846637719
+     "mean_auroc": 0.5134280124576928
     }
    }
   }

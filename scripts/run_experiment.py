@@ -25,7 +25,27 @@ WINDOWS = [20, 40, 60, 90, 120, 180, 300, 600]
 ALPHAS = (0.05, 0.10)
 NSPLIT = 10
 K = len(data.TYPES)
+
+
+def provenance():
+    return {
+        "maturity_level": 5,
+        "public_data": {
+            "name": "NPPAD simulated PWR accident runs (NuclearPowerPlantAccidentData)",
+            "url": "https://github.com/thu-inet/NuclearPowerPlantAccidentData",
+            "licence": "CC BY 4.0 (Sci. Data 2022; repository terms)",
+            "accessed": "2026-12-17",
+        },
+        "reproduce": "python scripts/run_experiment.py",
+        "statistics": (
+            "mean and standard deviation over 10 run-level random splits; "
+            "first-correct-singleton timing CDF over pooled test runs"
+        ),
+    }
+
+
 out = {
+    **provenance(),
     "n_runs": len(y),
     "types": data.TYPES,
     "runs_per_type": {t: int((y == i).sum()) for i, t in enumerate(data.TYPES)},
@@ -60,6 +80,8 @@ def _mean_std(rows, key):
     return [float(np.mean(vals)), float(np.std(vals))]
 
 
+majority_by_window = {w: [] for w in WINDOWS}
+
 for alpha in ALPHAS:
     res = {w: [] for w in WINDOWS}
     first = []
@@ -70,6 +92,10 @@ for alpha in ALPHAS:
             f_tr, scale = features.window_features(X[tr], w)
             f_ca, _ = features.window_features(X[ca], w, scale)
             f_te, _ = features.window_features(X[te], w, scale)
+            if alpha == ALPHAS[0]:
+                _maj, _ = np.unique(y[tr], return_counts=True)
+                majority_label = _maj[np.argmax(_)]
+                majority_by_window[w].append(float(np.mean(y[te] == majority_label)))
             model = fit(f_tr, y[tr], seed)
             q = conformal.threshold(model.predict_proba(f_ca), y[ca], alpha)
             prob = model.predict_proba(f_te)
@@ -195,6 +221,23 @@ def _pack(per_type):
         "mean_auroc": float(np.mean([r["auroc"] for r in per_type])),
     }
 
+
+out["baselines"] = {
+    "names": [
+        "training-set majority accident label per window",
+        "random forest point prediction without conformal sets",
+        "class-conditional Mahalanobis open-set score in PCA subspace",
+        "multinomial logistic energy open-set score in PCA subspace",
+    ],
+    "majority_label_accuracy": {
+        str(w): _mean_std(
+            [{"accuracy": v} for v in majority_by_window[w]],
+            "accuracy",
+        )
+        for w in WINDOWS
+    },
+    "rf_point_accuracy_alpha_0.05": out["closed_set"]["alpha_0.05"]["by_window"],
+}
 
 out["open_set_scores"] = {
     "alpha": 0.05,
