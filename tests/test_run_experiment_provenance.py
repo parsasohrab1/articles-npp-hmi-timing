@@ -28,9 +28,6 @@ def test_results_file_keeps_provenance_and_measured_baselines():
         payload = json.load(handle)
     assert payload.get("maturity_level") == 5
     baselines = payload.get("baselines")
-    assert baselines is not None
-    if isinstance(baselines, dict):
-        assert "majority_label_accuracy" in baselines
-        assert "names" in baselines
-    else:
-        raise AssertionError("baselines must be a dict with measured majority_label_accuracy after rerun")
+    assert isinstance(baselines, dict), "baselines must be a dict with measured metrics"
+    assert "majority_label_accuracy" in baselines
+    assert "names" in baselines
