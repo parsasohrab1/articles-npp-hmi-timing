@@ -54,7 +54,6 @@ def logged_in(page) -> bool:
     if not frame:
         return False
     text = frame.locator("body").inner_text()
-  # logged in when login form replaced by author menu
     return "Author Login" not in text and (
         "Submit New Manuscript" in text
         or "Submissions Being Processed" in text
